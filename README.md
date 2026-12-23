@@ -19,7 +19,8 @@ Um pequeno app de bandeja (ícone perto do relógio) que, enquanto o Spotify est
 ## Como usar
 
 1. Instale o Spotify oficial.
-2. Baixe o `Setup-SpotifyCarbon.exe` (Releases) e execute.
+2. Baixe o `Setup-SpotifyCarbon.exe` (Releases) e execute:
+   **⬇️ https://github.com/jogotvyt-ux/spotify-carbon/releases/tag/v0.2**
 3. O ícone vermelho aparece na bandeja (perto do relógio, na setinha `^`).
 4. Clique nele:
    - ✔ **Ligado** / **Desligado**
